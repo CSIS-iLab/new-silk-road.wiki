@@ -1,8 +1,8 @@
 ## Participants
 
-**Project Owner**: Person in charge of vision, typically key stakeholder **???**
+**Project Owner**: Dr. John Hamre
 
-**Stakeholders**: David Parker, **???**
+**Stakeholders**: Josieane Gabel, Matthew Goodman, David Parker, Daniel Sofio
 
 **Team**: Alison Bours, Paul Franz, Daniel Cloud, Willa Hine
 
