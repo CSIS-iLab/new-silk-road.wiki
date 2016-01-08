@@ -24,6 +24,7 @@ The site will appear as a comprehensive resource on all matters related to the â
 * CSIS scholars will be able to curate (create/edit) an explorable, interlinked knowledge base 
   * knowledge base will allow annotations
   * knowledge base will have a system for categorizing/tagging content
+  * knowledge base will allow for multiple parent categories
 * Users will be able to search knowledge base as well as browse by category/tag
 * Site will have an interactive map page of Eurasia that provides options for exploring relevant datasets
   * Users will be able to toggle the display of layers of data (as permitted by technical constraints) on map
