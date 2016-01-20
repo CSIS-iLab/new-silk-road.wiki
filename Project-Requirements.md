@@ -62,6 +62,9 @@ The site will appear as a comprehensive resource on all matters related to the â
   * **Long-form storytelling**: Page type that will permit for longer and more media-rich stories;
   * **Blog posts/analysis**: Short posts that update users on the latest developments in Asia; for example, news stories, changes to the website itself, and short analysis from experts.
 
+** Homepage **
+* Site will have a homepage that integrates all three major elements in a seamless and easy-to-navigate interface;
+
 ### Technical
 
 * Site will provide a method for research staff to add and edit new content to story pages, knowledge base, and interactive map;
