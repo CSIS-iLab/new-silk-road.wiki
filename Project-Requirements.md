@@ -68,7 +68,7 @@ The site will appear as a comprehensive resource on all matters related to the â
 
 ### Technical
 
-* Site will provide a method for research staff to add and edit new content to story pages, knowledge base, and interactive map;
+* Site will provide a method for research staff to add and edit content/data to story pages, knowledge base, and interactive map;
 * Embeds of the interactive map and knowledge base entries can be generated to populate story-based entries;
 * Training will be provided to research staff to show best methods/practice for content curation;
 * Site will provide access to program's social media accounts and integrate frictionless sharing functionality with content and social media services;
@@ -77,7 +77,7 @@ The site will appear as a comprehensive resource on all matters related to the â
 
 ### Usability
 
-* Site features will be interactive and easy to use. They will seamlessly link, through design choices and functionality, the three aforementioned main components of the project;
+* Site features will be interactive and easy to use. They will seamlessly link, through design choices and functionality, the three main components of the project;
   * Users will be able to search knowledge base as well as browse by category/tag.
-* Content should be viewable on mobile devices, though some features may work differently or be excluded in order to maintain ease of use on mobile;
+* Content will be viewable on mobile devices, though some features may work differently or be excluded in order to maintain ease of use on mobile;
 * The site aesthetic will be clean and simple, with an intuitive navigation system and clear links between its component parts.
