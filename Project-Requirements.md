@@ -15,12 +15,19 @@
 **Research Team**: David Parker, Dan Sofio, Reconnecting Asia program interns
 
 **Development, Design, & Production Team**: 
+
 Caroline Amenabar, Designer
+
 Alison Bours, UX/Design Lead
+
 Daniel Cloud, Development Lead
+
 Nirja Desai, Video/Motion Graphics Team
+
 Sam Ellis, Video/Motion Graphics Team
+
 Paul Franz, Director
+
 Willa Hine, Developer
 
 ## Project Goals & Objectives
