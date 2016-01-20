@@ -59,11 +59,11 @@ The site will appear as a comprehensive resource on all matters related to the â
 **Story Entries (Blog/Longform Narrative Content Updates)**
 * Site will have an ability to publish content updates that are not part of the knowledge base or map;
 * Updates will require different page templates
-  * **Long-form storytelling**: Page type that will permit for longer and more media-rich stories;
-  * **Blog posts/analysis**: Short posts that update users on the latest developments in Asia; for example, news stories, changes to the website itself, and short analysis from experts.
+  * **Long-form storytelling**: Page type that will permit for longer and more media-rich "stories";
+  * **Blog posts/analysis**: Short posts that update users on the latest developments in Asia; for example, news analysis, changes to the website itself, and short commentary from experts.
 
 **Homepage and static subpages**
-* Site will have a homepage that integrates all three major elements in a seamless and easy-to-navigate interface;
+* Site will have a homepage that integrates access to all three major elements in a seamless and easy-to-navigate interface;
 * Site will also have an **about**, **contact**, and **history/methodology** sub-pages;
 
 ### Technical
@@ -71,7 +71,7 @@ The site will appear as a comprehensive resource on all matters related to the â
 * Site will provide a method for research staff to add and edit content/data to story pages, knowledge base, and interactive map;
 * Embeds of the interactive map and knowledge base entries can be generated to populate story-based entries;
 * Training will be provided to research staff to show best methods/practice for content curation;
-* Site will provide access to program's social media accounts and integrate frictionless sharing functionality with content and social media services;
+* Site will provide links to program's social media accounts and integrate frictionless sharing functionality with content and social media services;
 * Analytics and usage statistics will be tracked and provided;
 * Site will function on mobile and desktop browsers.
 
