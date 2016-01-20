@@ -68,8 +68,8 @@ The site will appear as a comprehensive resource on all matters related to the â
 
 ### Technical
 
-* Site will provide a method for research staff to add and edit content/data to story pages, knowledge base, and interactive map;
-* Embeds of the interactive map and knowledge base entries can be generated to populate story-based entries;
+* Site will provide a non-technical method for research staff to add and edit content/data to story pages, knowledge base, and interactive map;
+* Embeds of the interactive map and knowledge base entries can be generated to populate story-based pages;
 * Training will be provided to research staff to show best methods/practice for content curation;
 * Site will provide links to program's social media accounts and integrate frictionless sharing functionality with content and social media services;
 * Analytics and usage statistics will be tracked and provided;
