@@ -11,4 +11,3 @@
 # Data-related
 
 - Create relationships between knowledgebase pages and other data (projects and other tabular data)
-- 
