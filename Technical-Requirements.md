@@ -1,0 +1,4 @@
+- Editor with GUI controls
+- Image and document uploads
+- Data backup and recovery
+- Secure login
