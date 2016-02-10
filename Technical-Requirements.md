@@ -2,3 +2,4 @@
 - Image and document uploads
 - Data backup and recovery
 - Secure login
+- Ability to create custom ["flat" pages](https://docs.djangoproject.com/en/1.9/ref/contrib/flatpages/)
