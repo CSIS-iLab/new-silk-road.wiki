@@ -11,3 +11,4 @@
 # Data-related
 
 - Create relationships between knowledgebase pages and other data (projects and other tabular data)
+- Flexible search. Maybe http://documentcloud.github.io/visualsearch/?
