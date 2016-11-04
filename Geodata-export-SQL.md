@@ -1,4 +1,4 @@
-```
+```sql
 DROP VIEW IF EXISTS geo_lines CASCADE;
 
 
