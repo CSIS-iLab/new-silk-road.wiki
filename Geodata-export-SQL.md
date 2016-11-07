@@ -97,12 +97,13 @@ LEFT OUTER JOIN infrastructure_infrastructuretype AS t2 ON t1.infrastructure_typ
 
 CREATE VIEW all_geo_with_projects AS
 SELECT t.feature_id,
-       t.geometrystore_label AS coll_label,
-       t.collection_identifier AS coll_ident,
+       t.geometrystore_label AS gstore_lbl,
+       t.collection_identifier AS gstore_id,
        t.geom_label,
        t.geom,
        t.geom_type,
-       string_agg(p.project_identifier::text, '|') AS project_identifiers,
+       string_agg(DISTINCT p.project_identifier::text, '|') AS project_identifiers,
+       string_agg(DISTINCT p.infrastructure_type::text, '|') AS infrastructure_type,
        bool_or(p.verified_path) AS verified_path
 FROM all_geo AS t
 LEFT OUTER JOIN project_data AS p ON t.geometrystore_id = p.geometrystore_id
@@ -118,11 +119,12 @@ GROUP BY t.feature_id,
 
 CREATE VIEW all_geo_lines_with_projects AS
 SELECT feature_id,
-       coll_label,
-       coll_ident,
+       gstore_lbl,
+       gstore_id,
        geom_label,
        geom,
        project_identifiers,
+       infrastructure_type,
        verified_path
 FROM all_geo_with_projects
 WHERE geom_type = 'LINESTRING';
@@ -130,11 +132,12 @@ WHERE geom_type = 'LINESTRING';
 
 CREATE VIEW all_geo_points_with_projects AS
 SELECT feature_id,
-       coll_label,
-       coll_ident,
+       gstore_lbl,
+       gstore_id,
        geom_label,
        geom,
        project_identifiers,
+       infrastructure_type,
        verified_path
 FROM all_geo_with_projects
 WHERE geom_type = 'POINT';
@@ -142,11 +145,12 @@ WHERE geom_type = 'POINT';
 
 CREATE VIEW all_geo_polygons_with_projects AS
 SELECT feature_id,
-       coll_label,
-       coll_ident,
+       gstore_lbl,
+       gstore_id,
        geom_label,
        geom,
        project_identifiers,
+       infrastructure_type,
        verified_path
 FROM all_geo_with_projects
 WHERE geom_type = 'POLYGON';
